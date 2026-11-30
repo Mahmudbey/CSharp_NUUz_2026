@@ -1,0 +1,17 @@
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\bin\Debug\net10.0\Maxmud_32_IO.exe
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\bin\Debug\net10.0\Maxmud_32_IO.deps.json
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\bin\Debug\net10.0\Maxmud_32_IO.runtimeconfig.json
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\bin\Debug\net10.0\Maxmud_32_IO.runtimeconfig.dev.json
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\bin\Debug\net10.0\Maxmud_32_IO.dll
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\bin\Debug\net10.0\Maxmud_32_IO.pdb
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\Maxmud_32_IO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\Maxmud_32_IO.AssemblyInfoInputs.cache
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\Maxmud_32_IO.AssemblyInfo.cs
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\Maxmud_32_IO.csproj.CoreCompileInputs.cache
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\Maxmud_32_IO.sourcelink.json
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\Maxmud_32_IO.dll
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\refint\Maxmud_32_IO.dll
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\Maxmud_32_IO.pdb
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\Maxmud_32_IO.genruntimeconfig.cache
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\ref\Maxmud_32_IO.dll
+C:\Users\Max\Documents\Asosiy\Docs\#Projects\C#\csharp-labs\_GitHub_CSharp_NUUz_2026\Maxmud_32_IO\obj\Debug\net10.0\Maxmud_3.E0793277.Up2Date
